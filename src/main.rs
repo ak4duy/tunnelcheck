@@ -15,7 +15,7 @@ use std::{
 };
 
 #[derive(Parser)]
-#[command(name = "tunnelcheck", about = "Check services behind your tunnel")]
+#[command(name = "tunnelcheck", version, about = "Check services behind your tunnel")]
 struct Cli {
     /// Path to config file
     #[arg(short, long)]
